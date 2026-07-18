@@ -1,10 +1,12 @@
 # Hi there, I'm Hyukin Kwon 👋
 **Game Client Developer** focusing on Scalable Architecture, Real-time Data Synchronization, and Tooling Optimization.
 
+# 안녕하세요.
+저는 확장성 있는 아키텍처, 실시간 데이터 동기화, 그리고 툴 최적화에 집중하는 게임 클라이언트 개발자입니다.
+
 ---
 
 ### 🚀 About Me
-효율적인 아키텍처와 자동화를 통해 비즈니스 가치를 극대화하는 개발자입니다. 
 대규모 MMORPG 환경에서의 실시간 데이터 동기화 및 안정적인 시스템 설계 경험을 보유하고 있습니다.
 
 * **Problem Solver:** 복잡한 도메인 지식을 기술 사양으로 명확히 구체화하며, 유관 부서 간의 소통 효율을 높이는 '커뮤니케이션' 능력을 갖추고 있습니다.

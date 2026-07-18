@@ -20,7 +20,7 @@
 | :--- | :--- |
 | **Languages** | C#, Lua, C++, Java, Python |
 | **Engines & Frameworks** | Unity, .NET |
-| **Platforms & Tools** | Android, iOS, Git, GitHub Actions, Docker |
+| **Platforms & Tools** | Android, iOS, Git, GitHub |
 
 ---
 

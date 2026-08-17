@@ -44,7 +44,7 @@
 
 `2023.06 – 현재`
 
-- **마비노기 모바일** 개발 및 라이브 서비스 대응
+- **마비노기 모바일** 개발 및 라이브 서비스 대응 (https://devcat.com/#project)
 - 대규모 MMORPG 환경에 최적화된 **실시간 데이터 동기화 및 데이터 정합성 보장 로직** 구현
 - 기획 의도에 최적화된 핵심 피처 아키텍처 설계 및 구현
 - 글로벌 서비스 운영 과정에서 발생하는 기술적 난제 대응 및 시스템 개선
@@ -53,7 +53,7 @@
 
 `2020.10 – 2023.05`
 
-- **가디언 테일즈** 글로벌 라이브 콘텐츠 및 시스템 구현
+- **가디언 테일즈** 글로벌 라이브 콘텐츠 및 시스템 구현 (https://guardiantales.kakaogames.com/)
 - 메인 퀘스트 시나리오 연출 및 핵심 게임 로직 개발 (C#, Unity, Lua)
 - **Lua 기반 인하우스 퀘스트 제작 툴** 구축 기여 — 런타임 리로딩 지원
 - 인터페이스 기반 컴포넌트 구조 개선을 통한 엔티티 개발 효율성 제고
@@ -101,7 +101,7 @@ shapes every decision, and I care about system design that stays maintainable lo
 
 `2023.06 – Present`
 
-- Development and live service operations for **Mabinogi Mobile**
+- Development and live service operations for **Mabinogi Mobile** (https://devcat.com/#project)
 - Implemented **real-time data synchronization and consistency-guarantee logic** tuned for a large-scale MMORPG
 - Designed and implemented core feature architecture aligned with design intent
 - Resolved technical challenges arising in global service operations and drove system improvements
@@ -110,7 +110,7 @@ shapes every decision, and I care about system design that stays maintainable lo
 
 `2020.10 – 2023.05`
 
-- Global live content and systems for **Guardian Tales**
+- Global live content and systems for **Guardian Tales** (https://guardiantales.kakaogames.com/)
 - Main quest staging and core game logic development (C#, Unity, Lua)
 - Contributed to an **in-house Lua-based quest authoring tool** with runtime reloading
 - Improved entity development efficiency through an interface-based component structure
